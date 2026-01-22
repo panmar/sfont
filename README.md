@@ -2,7 +2,7 @@
 
 Minimal header-only OpenGL font rendering for debugging. Monospaced bitmap font, no external dependencies.
 
-![screenshot](screenshot.png)
+<p align="center"><img src="screenshot.png" alt="screenshot"></p>
 
 ## Usage
 
