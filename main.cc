@@ -32,7 +32,7 @@ int main() {
         glfwWindowHint(GLFW_COCOA_RETINA_FRAMEBUFFER, GL_FALSE);
     }
 
-    GLFWwindow* window = glfwCreateWindow(window_width, window_height, "glfont",
+    GLFWwindow* window = glfwCreateWindow(window_width, window_height, "sfont",
                                           nullptr, nullptr);
 
     if (!window) {
@@ -49,8 +49,8 @@ int main() {
         return 0;
     }
 
-    auto font = glfont::Font{};
-    if (!glfont::create_font(&font, 18, 2)) {
+    auto font = sfont::Font{};
+    if (!sfont::create_font(&font, 18, 2)) {
         printf("Font creation failure\n");
         return 0;
     }
@@ -64,19 +64,19 @@ int main() {
 
         float color[] = {0.0f, 0.f, 0.f, 1.f};
         int viewport[] = {window_width, window_height};
-        glfont::draw_text(font, "0123456789:;<=>?@ABCDEFGHIJK", 50, 50,
-                          viewport, color);
-        glfont::draw_text(font, "LMNOPQRSTUVWXYZ", 50, 150, viewport, color);
-        glfont::draw_text(font, "!\"#$%&'()*+,-./", 50, 250, viewport, color);
-        glfont::draw_text(font, "[\\]^_`", 50, 350, viewport, color);
-        glfont::draw_text(font, "abcdefghijklmnopqrstuvwxyz{|}", 50, 450,
-                          viewport, color);
-        glfont::draw_text(font, "Hello world!!!111(one)", 50, 550, viewport,
-                          color);
-        glfont::draw_text(font, std::string("QWERTY").c_str(), 150, 650,
-                          viewport, color);
-        glfont::draw_text(font, "aijbwemiojpidjaijiijj", 200, 750, viewport,
-                          color);
+        sfont::draw_text(font, "0123456789:;<=>?@ABCDEFGHIJK", 50, 50, viewport,
+                         color);
+        sfont::draw_text(font, "LMNOPQRSTUVWXYZ", 50, 150, viewport, color);
+        sfont::draw_text(font, "!\"#$%&'()*+,-./", 50, 250, viewport, color);
+        sfont::draw_text(font, "[\\]^_`", 50, 350, viewport, color);
+        sfont::draw_text(font, "abcdefghijklmnopqrstuvwxyz{|}", 50, 450,
+                         viewport, color);
+        sfont::draw_text(font, "Hello world!!!111(one)", 50, 550, viewport,
+                         color);
+        sfont::draw_text(font, std::string("QWERTY").c_str(), 150, 650,
+                         viewport, color);
+        sfont::draw_text(font, "aijbwemiojpidjaijiijj", 200, 750, viewport,
+                         color);
 
         {
             GLenum err;

@@ -2,7 +2,7 @@
 
 #include <cstring>
 
-namespace glfont {
+namespace sfont {
 
 // clang-format off
 static const int glyphs[] = {
@@ -1565,7 +1565,7 @@ inline void release_font(Font& font) {
 }
 
 inline void draw_text(const Font& font, const char* text, int x, int y,
-               int viewport[2], float color[4]) {
+                      int viewport[2], float color[4]) {
     glUseProgram(font.program);
     glBindVertexArray(font.vao);
     glBindBuffer(GL_UNIFORM_BUFFER, font.ubo);
@@ -1594,4 +1594,4 @@ inline void draw_text(const Font& font, const char* text, int x, int y,
     }
 }
 
-}  // namespace glfont
+}  // namespace sfont
