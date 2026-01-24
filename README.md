@@ -1,6 +1,6 @@
 # sfont
 
-Minimal header-only OpenGL font rendering for debugging. Monospaced bitmap font, no external dependencies.
+Minimal header-only OpenGL font rendering. No external dependencies.
 
 <p align="center"><img src="screenshot.png" alt="screenshot"></p>
 
